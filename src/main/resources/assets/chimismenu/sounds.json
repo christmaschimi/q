@@ -1,0 +1,12 @@
+{
+  "auction_win": {
+    "sounds": [
+      { "name": "chimismenu:auction_win", "stream": false }
+    ]
+  },
+  "snipe_alarm": {
+    "sounds": [
+      { "name": "chimismenu:snipe_alarm", "stream": false }
+    ]
+  }
+}
